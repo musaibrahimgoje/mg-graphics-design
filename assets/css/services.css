@@ -1,0 +1,433 @@
+/* Services Page Styles */
+
+/* Page Banner */
+.page-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../images/services-banner.jpg') no-repeat center center;
+    background-size: cover;
+    padding: 100px 0;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 60px;
+}
+
+.page-banner h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.page-banner p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Services Overview */
+.services-overview {
+    padding: 60px 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background-color: var(--bg-card);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 0;
+    background-color: var(--primary-color);
+    transition: height 0.3s ease;
+}
+
+.service-card:hover::before {
+    height: 100%;
+}
+
+.service-icon {
+    width: 70px;
+    height: 70px;
+    background-color: rgba(180, 30, 18, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.service-icon i {
+    font-size: 28px;
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon i {
+    color: #fff;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.service-card p {
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+}
+
+.service-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+    flex-grow: 1;
+}
+
+.service-features li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.service-features li i {
+    color: var(--primary-color);
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.service-details-btn {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+/* Service Details */
+.service-details {
+    padding: 80px 0;
+    border-top: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.service-details:first-of-type {
+    border-top: none;
+}
+
+.service-details.highlight {
+    background-color: rgba(180, 30, 18, 0.05);
+}
+
+.service-details-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.service-details-content.reverse {
+    flex-direction: row-reverse;
+}
+
+.service-details-text {
+    flex: 1;
+}
+
+.service-details-image {
+    flex: 1;
+    text-align: center;
+}
+
+.service-details-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: var(--shadow-md);
+}
+
+.service-details h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.service-tagline {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+.service-details h3 {
+    font-size: 1.5rem;
+    margin: 30px 0 15px;
+}
+
+.service-list {
+    padding-left: 20px;
+}
+
+.service-list li {
+    margin-bottom: 15px;
+}
+
+.service-list strong {
+    color: var(--text-primary);
+}
+
+/* Process Section */
+.process {
+    padding: 80px 0;
+    background-color: var(--bg-light);
+}
+
+.process-timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 60px auto 0;
+}
+
+.process-timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 35px;
+    width: 2px;
+    background-color: var(--primary-color);
+}
+
+.process-step {
+    position: relative;
+    padding-left: 80px;
+    margin-bottom: 50px;
+}
+
+.process-step:last-child {
+    margin-bottom: 0;
+}
+
+.process-number {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 70px;
+    height: 70px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    z-index: 1;
+}
+
+.process-content {
+    background-color: var(--bg-card);
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+}
+
+.process-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.process-content p {
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+/* FAQ Section */
+.faq {
+    padding: 80px 0;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.faq-item {
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.faq-question {
+    padding: 20px 25px;
+    background-color: var(--bg-card);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.faq-question h3 {
+    font-size: 1.1rem;
+    margin: 0;
+    font-weight: 600;
+}
+
+.faq-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.faq-toggle i {
+    transition: all 0.3s ease;
+    color: var(--primary-color);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    background-color: var(--bg-card);
+}
+
+.faq-answer p {
+    padding: 0 25px 20px;
+    margin: 0;
+    color: var(--text-secondary);
+}
+
+.faq-item.active .faq-question {
+    background-color: rgba(180, 30, 18, 0.05);
+}
+
+/* CTA Section */
+.cta-section {
+    padding: 80px 0;
+    background: linear-gradient(rgba(180, 30, 18, 0.9), rgba(180, 30, 18, 0.9)), url('../images/cta-bg.jpg') no-repeat center center;
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+}
+
+.cta-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.cta-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .service-details-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .service-details-content.reverse {
+        flex-direction: column;
+    }
+    
+    .service-details-image {
+        order: -1;
+    }
+    
+    .service-details-content.reverse .service-details-image {
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-banner h1 {
+        font-size: 2.5rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+    
+    .process-timeline::before {
+        left: 25px;
+    }
+    
+    .process-step {
+        padding-left: 60px;
+    }
+    
+    .process-number {
+        width: 50px;
+        height: 50px;
+        font-size: 1.4rem;
+    }
+    
+    .cta-content h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-banner {
+        padding: 70px 0;
+    }
+    
+    .page-banner h1 {
+        font-size: 2rem;
+    }
+    
+    .service-details h2 {
+        font-size: 1.8rem;
+    }
+    
+    .service-tagline {
+        font-size: 1.1rem;
+    }
+    
+    .process-content {
+        padding: 20px;
+    }
+    
+    .faq-question h3 {
+        font-size: 1rem;
+    }
+}

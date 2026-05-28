@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" viewBox="0 0 200 100">
+  <!-- Company Logo: Natural Foods Co. -->
+  <rect width="200" height="100" fill="#ffffff" rx="10" ry="10"/>
+  
+  <!-- Leaf icon -->
+  <g transform="translate(30, 25)">
+    <path d="M25 10 Q45 25 25 40 Q5 25 25 10" fill="#20c997" opacity="0.8"/>
+    <path d="M25 10 Q25 25 25 40" fill="none" stroke="#20c997" stroke-width="2"/>
+  </g>
+  
+  <!-- Company name -->
+  <g transform="translate(70, 40)">
+    <text font-family="Arial, sans-serif" font-weight="bold" font-size="18" fill="#20c997">NATURAL</text>
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="18" fill="#333333">FOODS CO.</text>
+  </g>
+  
+  <!-- Decorative element -->
+  <line x1="10" y1="80" x2="190" y2="80" stroke="#20c997" stroke-width="2" stroke-dasharray="1,3"/>
+</svg>

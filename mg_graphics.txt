@@ -1,0 +1,31 @@
+a graphics designer portpolio web app with very good and moderm ui design and very interactive landing page 
+that show my graphics design work certification customers review and buttons animations hover effect 
+also a ligth mode and dark mode features support
+and soo many features
+
+
+------frontend------
+and also with some pages like 
+1 homepage
+2 our servives
+3 about us
+4 contact us
+5 our blog
+
+-------backend-------
+admin panel that i can control my website eg.
+
+1 post new blog
+2 recieving and replying messages
+3 bulk sms message and email messages
+4 post my graphics designing work
+5 user login and registration
+
+
+-----infomation about the website-------
+website name: MG GRAPHICS
+slogan/subtitle: Home Of Graphics Design
+website color: #b41e12
+
+
+
